@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>MAPHOLISA DATING SITE</title>
+</head>
+<style>
+body{
+font-family:arial,sans-serif;
+color:black;
+background-color:lightpink;
+color:#333;
+
+}
+</style>
+<center>
+<nav>
+<a href="dating.html">Home|</a>
+<a href="dating.html">About Us|</a>
+
+</nav>
+<body>
+<h1>MAPHOLISA DATING SITE</h1>
+
+<img src="dating.PNG" class="logo" height="300" width="300">
+<center>
+<h2>adivice section </h2>
+</center>
+
+<center>
+
+<li>how to get your ex back</li>
+<li>how to build confidence </li>
+<li>signs she still likes you</li>
+
+<h2>Quotes Section</h2>
+
+<li>Love quotes</li>
+<li>Breakup quotes</li>
+<li>Motivation quotes</li>
+
+<h1>dating profile</h1>
+<div>
+<img src="boy1.jpg"class ="logo"height="270"width="270">
+<h3> Adivhaho is 23 years of age <h3>
+<p>he enjoyes to play sports and music too</p>
+<button>like</button>
+</div>
+<a href="index.html">back home</a>
+<div>
+<img src="girl21..jpg"class="logo"height="270"width="270">
+</div>
+<h3>isabela is 26 girl years of age </h3>
+<p>she enjoyes going out with friends </p>
+<button>like</button>
+</div>
+</center>
+<div>
+<a href="index. html">back home </a>
+</div>
+</body>
+</html>
